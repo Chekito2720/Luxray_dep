@@ -1,0 +1,7 @@
+<resources>
+    <color name="luxray_blue">#1565C0</color>
+    <color name="luxray_yellow">#FDD835</color>
+    <color name="widget_text">#FFFFFF</color>
+    <color name="widget_text_secondary">#D7DEEA</color>
+    <color name="surface">#121820</color>
+</resources>
