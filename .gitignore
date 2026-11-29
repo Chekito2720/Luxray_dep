@@ -50,6 +50,9 @@ luxraywaer/build/
 *.aab
 
 
+# El wrapper de Windows del proyecto Android del widget sí se versiona
+!android-widget/gradlew.bat
+
 # Binarios de herramientas descargables (no codigo fuente)
 practica-11/tools/k6/
 practica-13-14/tools/act/

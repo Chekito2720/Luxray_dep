@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">LuxRay Widget</string>
+    <string name="widget_label">Actividades pendientes</string>
+    <string name="login_title">Entrar a LuxRay</string>
+    <string name="login_hint_email">Correo</string>
+    <string name="login_hint_password">Contraseña</string>
+    <string name="login_button">Iniciar sesión</string>
+    <string name="config_title">Transparencia del widget</string>
+    <string name="config_hint">Desliza para elegir cuánto se ve el fondo del widget.</string>
+    <string name="save_button">Guardar</string>
+    <string name="refresh">Actualizar</string>
+    <string name="settings">Transparencia</string>
+    <string name="empty_widget">No hay actividades pendientes</string>
+    <string name="login_required">Inicia sesión en la app para ver tus actividades</string>
+    <string name="open_web">Abrir en LuxRay</string>
+    <string name="sign_out">Cerrar sesión</string>
+</resources>
